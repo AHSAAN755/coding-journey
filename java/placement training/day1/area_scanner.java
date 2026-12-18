@@ -4,6 +4,7 @@ public class area_scanner{
         Scanner sc = new Scanner(System.in);
         int r=sc.nextInt();
         double area= (22/7.0)*r*r;
-        System.err.println(area);
+        System.out.println(area);
+        sc.close();
     }
 }
