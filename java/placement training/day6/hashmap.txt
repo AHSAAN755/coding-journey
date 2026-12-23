@@ -1,0 +1,19 @@
+hashmap is a class in collections framework
+-> to read data in pairs as key:value
+ex  rollno & name, 
+    jersey no & player name
+        -18:"virat"
+-> keys has to be unique
+-> it is mutable
+-> it is unordered collections of pairs
+syntax:
+    import java.util.hashmap;
+    Hashmap<integer,String> map=new HashMap<>();
+
+    int->Integer
+    float-Float
+    double->Double
+
+    
+-> 
+-> 
