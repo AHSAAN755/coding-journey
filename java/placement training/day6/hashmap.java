@@ -21,6 +21,14 @@ public class hashmap {
         System.out.println(map.get(45));
         System.out.println(map.get(32));//null
         System.out.println(map.getOrDefault(32,"Unknown"));
-
+        //to check empty or not
+        System.out.println(map.isEmpty());
+        //all values of HashMap
+        System.out.println(map.values());
+        map.put(17,"ABD");
+        for(int x:map.keySet()){
+            System.out.println(x+"->"+map.get(x));
+            
+        }
     }
 }
